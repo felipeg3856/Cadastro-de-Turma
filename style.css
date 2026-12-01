@@ -11,9 +11,9 @@ body {
   align-items: center;
   gap: 20px;
   margin-top: 90px;
-  background-image: url("images\ \(2\).jpg");
+  background-image: url("download\ \(3\).jpg");
+  background-repeat: no-repeat;
   background-size: cover;
-  background-position: center;
 }
 
 label,
@@ -33,4 +33,36 @@ button {
 }
 h2{
   color: white;
+}
+/* Tablet (a partir de 768px) */
+@media (min-width: 768px) {
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .apresentacao h1 {
+    font-size: 2.5rem;
+  }
+
+  .lista-projetos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 2.5rem;
+  }
+}
+
+/* PC / Desktop (a partir de 1024px) */
+@media (min-width: 1024px) {
+  .apresentacao h1 {
+    font-size: 2.8rem;
+  }
+
+  section {
+    padding: 2.6rem 0;
+  }
+
+  .lista-projetos {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.25rem 2.5rem;
+  }
 }
